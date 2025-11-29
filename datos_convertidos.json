@@ -1,0 +1,82 @@
+[
+  {
+    "ID": 1,
+    "NOMBRE": "FERNANDA",
+    "APELLIDO": "ARTEAGA",
+    "PARENTESCO": "AMIGO",
+    "NUMTEL": 4498675432,
+    "CORREO O RED SOCIAL": "fernanda.arteaga@correo-falso.net"
+  },
+  {
+    "ID": 2,
+    "NOMBRE": "JUAN",
+    "APELLIDO": "CALIXTO",
+    "PARENTESCO": "AMIGO",
+    "NUMTEL": 4465342198,
+    "CORREO O RED SOCIAL": "juan.calixto@correo-falso.net"
+  },
+  {
+    "ID": 3,
+    "NOMBRE": "ARON",
+    "APELLIDO": "SANCHES",
+    "PARENTESCO": "AMIGO",
+    "NUMTEL": 4476985423,
+    "CORREO O RED SOCIAL": "aron.sanches.LEGUSTAANRAM@correo-falso.net"
+  },
+  {
+    "ID": 4,
+    "NOMBRE": "PEDRO",
+    "APELLIDO": "SAMUDIO",
+    "PARENTESCO": "AMIGO",
+    "NUMTEL": 4454321221,
+    "CORREO O RED SOCIAL": "pedro.samudio@correo-falso.net"
+  },
+  {
+    "ID": 5,
+    "NOMBRE": "REGINA",
+    "APELLIDO": "ESPINOSA",
+    "PARENTESCO": "AMIGO",
+    "NUMTEL": 4476543221,
+    "CORREO O RED SOCIAL": "regina.espinosa@correo-falso.net"
+  },
+  {
+    "ID": 6,
+    "NOMBRE": "MARIA",
+    "APELLIDO": "GUEVARA",
+    "PARENTESCO": "TIA",
+    "NUMTEL": 4433347698,
+    "CORREO O RED SOCIAL": "maria.guevara@correo-falso.net"
+  },
+  {
+    "ID": 7,
+    "NOMBRE": "IGNACIO",
+    "APELLIDO": "MARTINEZ",
+    "PARENTESCO": "PRIMO",
+    "NUMTEL": 4444454444,
+    "CORREO O RED SOCIAL": "ignacio.martinez@correo-falso.net"
+  },
+  {
+    "ID": 8,
+    "NOMBRE": "LUIS",
+    "APELLIDO": "SANCHES",
+    "PARENTESCO": "PRIMO",
+    "NUMTEL": 5566768689,
+    "CORREO O RED SOCIAL": "luis.sanches@correo-falso.net"
+  },
+  {
+    "ID": 9,
+    "NOMBRE": "OSCAR",
+    "APELLIDO": "GUEVARA",
+    "PARENTESCO": "PRIMO",
+    "NUMTEL": 5587878777,
+    "CORREO O RED SOCIAL": "oscar.guevara@correo-falso.net"
+  },
+  {
+    "ID": 10,
+    "NOMBRE": "TADEO",
+    "APELLIDO": "RESENDIS",
+    "PARENTESCO": "TIO",
+    "NUMTEL": 5576676767,
+    "CORREO O RED SOCIAL": "Tadeo.resendis@correo-falso.net"
+  }
+]
